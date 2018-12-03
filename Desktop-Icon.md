@@ -26,4 +26,4 @@ Step 4: Hit the 'esc' key and type **:wq** to save file
 Step 5: Open firefox in ubuntu and save an image to desktop. Update your script
 ***
 
-Step 6: Add stats.desktop and Desktop Icon from Ubuntu desktop to your GitHub
+Step 6: **chmod +x stats.desktop** Add stats.desktop and Desktop Icon from Ubuntu desktop to your GitHub
